@@ -1,0 +1,30 @@
+# Binaries for programs and plugins
+/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, coverage and output files
+*.test
+coverage.out
+
+# Go workspace files
+go.work
+
+# Vendor directory
+/vendor/
+
+# Dependency directories
+/pkg/mod/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+
+infra/node_modules
+infra/cdk.out
+infra/dist
